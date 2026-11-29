@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: 85O6+LgDZnZwO1wDt4VUVQ
-! Version: 202611282123
+! Checksum: EIortX2g49VH4+cvXoIf3w
+! Version: 202611290242
 ! Title: EasyPrivacy
-! Last modified: 28 Nov 2026 21:23 UTC
+! Last modified: 29 Nov 2026 02:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -55,6 +55,7 @@
 .file-downloads.outbound-links.js
 .gatracking.js
 .gif?Log=
+.gif?puid=
 .hash.outbound-links.js
 .jp/pv?
 .jp/static/js/track.js
@@ -5306,6 +5307,7 @@ omni.soundestlink.com$image
 ||kokos.click^$third-party
 ||komtrack.com^$third-party
 ||kopsil.com^$third-party
+||krushmedia.com^$third-party
 ||ksyrium0014.com^$third-party
 ||l2.io^$third-party
 ||landingpg.com^$third-party
@@ -12867,6 +12869,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||affiliates.purevpn.com^
 ||agbi.com/kqmp6?
 ||agoda.net/v2/track
+||ai-watch.live/__l5e/trackevents
 ||aim.cloudflare.com/__log
 ||airgreenland.com/tracking/
 ||airtable.com/internal/
@@ -13692,6 +13695,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||gofundme.com/track
 ||gog-statics.com/js/frontpagelogintracking-$script,domain=gog.com
 ||gog-statics.com/js/loginTracking-$script,domain=gog.com
+||gogoanime.is/anclytic-ajax
 ||goodcar.com/js/parts/fp.js
 ||goodfon.com/stat/
 ||goodreads.com/logging
