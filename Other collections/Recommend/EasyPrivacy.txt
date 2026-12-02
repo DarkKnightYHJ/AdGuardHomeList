@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: SoCPGmsUfgvrlo+DkjFMGw
-! Version: 202612011832
+! Checksum: LediiJ9qj0a4wngT8sGCtg
+! Version: 202612021513
 ! Title: EasyPrivacy
-! Last modified: 01 Dec 2026 18:32 UTC
+! Last modified: 02 Dec 2026 15:13 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -684,6 +684,7 @@
 /CofinaHits.js
 /cogi-etracker.js
 /cohesion-latest.min.js
+/cohesion-tpo.min.js
 /cohesion/xs2.html
 /coinhive.min.js
 /coinimp-cache/*
@@ -8567,6 +8568,8 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.polarbyte.com^
 ||cdn.prod.euid.eu^
 ||cdn.ravm.tv^
+||cdn.rvohealth.com/cohesion/
+||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.seonintelligence.com^
 ||cdn.signalfx.com/o11y-gdi-rum/
 ||cdn.skypack.dev/uuid
@@ -9799,6 +9802,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||native-ads-events-api2.c4s-rd.services^
 ||navattic.com/api/events/
 ||naver.net/wcslog.js
+||navi.rvohealth.com/rum?
 ||navlink.com/__utmala.js
 ||nbcudigitaladops.com/hosted/housepix.gif
 ||nbcudigitaladops.com/hosted/util/geo_data.js
@@ -10371,6 +10375,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||sitebooster.com/sb/wix/p?$third-party
 ||sitecorecloud.io/v1/events/
 ||sitefinity.com/collect/
+||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php
 ||sitescdn.net/ytag/ytag.min.js
 ||skeepers.io/data/collect
 ||skypack.dev/@amplitude/
