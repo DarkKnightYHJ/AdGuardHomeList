@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: d4eqPzdFns6WKjNQ3z2PHw
-! Version: 202612041832
+! Checksum: EhxJcTkA63ftQvgQnzus3w
+! Version: 202612050121
 ! Title: ABP filters
-! Last modified: 04 Dec 2026 18:32 UTC
+! Last modified: 05 Dec 2026 01:21 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -4926,8 +4926,6 @@ otomoto.*#?#[data-testid="financing-widget-simulator-entrypoint"]:has(span:has-t
 otomoto.*,otodom.*#$#abort-on-property-read Baxter.targeting.ad_price; abort-on-property-read Baxter.targeting.ad_title; override-property-read Baxter.targeting emptyObj;
 otodom.*#$#hide-if-matches-xpath './/div[style[contains(text(), "Reklama")]]'
 otodom.*#$#hide-if-matches-xpath './/div[@*[starts-with(name(), "data-") and contains(., "baxter-slot")]]/parent::div[@*[starts-with(name(), "data-") and contains(.,"AdUnit") or contains(.,"SidebarAdContainer")]]'
-! #RM-117
-pinterest.*#$#json-prune 'jsonpath($.resource_response.data[?(@.id>":")]) jsonpath($.resource_response.data.results[?(@.id>":")]) jsonpath($.initialReduxState.resources.*.*.data[?(@.id>":")]) jsonpath($.initialReduxState.resources.*.*.data.results[?(@.id>":")]) jsonpath($.initialReduxState.pins[?(@.id>":")])'
 ! #RM-167
 ! HP&PP
 tokopedia.com#$#hide-if-contains /^Ad$/ 'div[data-testid^="divProductGrid"], div[data-testid^="divProduct"]>div' 'div>div[class][data-testid][data-action]>div[data-testid] a span[data-testid]'
