@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: TI7K9NxB+OefFkaVQIJFrg
-! Version: 202612110512
+! Checksum: BXobOAkFzozOKjZq2K8s7A
+! Version: 202612112242
 ! Title: Fanboy's Annoyance List
-! Last modified: 11 Dec 2026 05:12 UTC
+! Last modified: 11 Dec 2026 22:42 UTC
 ! Expires: 4 days (update frequency)
 ! License: http://creativecommons.org/licenses/by/3.0/
 ! Please report any unblocked content or problems by email or in our forums
@@ -33022,6 +33022,7 @@ apkpure.com,apkpure.net##.chrome-install-pop
 clayandbuck.com##.cnb-download-app-at-mobile
 coinpaprika.com##.coins-mobile-banner
 www.reddit.com##.configured-xpromo-bottom-sheet
+www.reddit.com##.configured-xpromo-bottom-sheet-v2
 kijiji.ca##.container-3757608091
 cbsnews.com##.content__cta
 gumtree.com.au##.continueInApp__container
@@ -41758,6 +41759,7 @@ realityjunkies.com##div:has(> p > a[href$="/legal/privacy"])
 jingdaily.com##div[aria-label="Cookie consent banner"]
 38-0.app,citizenportal.ai,console.upstage.ai,kittyscan.com,norisk.gg,opengraph.io,storeboard.com,streamelements.com,therealmediang.com##div[aria-label="Cookie consent"]
 webex.com##div[aria-label="Cookie information"]
+tooldock.dev##div[aria-label="Cookie preferences"]
 lowyinstitute.org##div[aria-label="Privacy notice"]
 utrechtart.com##div[aria-label="cookie consent banner"]
 bicycling.com,biography.com,caranddriver.com,cosmopolitan.com,countryliving.com,delish.com,elle.com,elledecor.com,esquire.com,goodhousekeeping.com,harpersbazaar.com,housebeautiful.com,menshealth.com,pitchfork.com,popularmechanics.com,prevention.com,roadandtrack.com,runnersworld.com,thepioneerwoman.com,townandcountrymag.com,womenshealthmag.com##div[aria-label^="Privacy Disclosure"]
@@ -48328,6 +48330,7 @@ asna.ru##.modalCookies_root__356Q-
 shophair.ru##.modal_popup_sessid_box
 nspk.ru##.modals-cookies
 c-o-k.ru##.msg-text
+health-diet.ru##.mzr-cookie-notice
 eldorado.ru##.nK
 nbki.ru##.newcookies
 our-news.ru##.nn-cookie-bar
@@ -50755,17 +50758,11 @@ fitbook.de#@#.cnx-player-wrapper
 @@||pa.pinpoll.com/v1$domain=sport1.de
 @@||static.pinpoll.com/static/$domain=sport1.de
 @@||tools.pinpoll.com/global.js$domain=sport1.de
-! FD-7354
-handelsblatt.com##.ob-p.ob-dynamic-rec-container
-@@||handelsblatt.com^$generichide
 ! FD-7355
 @@||assets.adobedtm.com/101b76c36d9a/$domain=faz.net
 ! FD-7357
 @@||g.doubleclick.net/gampad/ads?$xmlhttprequest,domain=spiegel.de
 @@||benelph.de^$image,domain=spiegel.de
-! FD-7366
-@@||zeit.de^$generichide
-zeit.de##.ob-widget:has(.ob-p.ob-dynamic-rec-container)
 ! FD-7391
 @@||a.omappapi.com/app/js/api.min.js$domain=finanzen.net
 ! FD-7435
