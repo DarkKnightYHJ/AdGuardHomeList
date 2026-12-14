@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: iTLBYfX9wYRo6aJNubXrOQ
-! Version: 202612132042
+! Checksum: RI9XvIUSedf23uhF3MQHlA
+! Version: 202612140912
 ! Title: EasyPrivacy
-! Last modified: 13 Dec 2026 20:42 UTC
+! Last modified: 14 Dec 2026 09:12 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -484,6 +484,7 @@
 /b/stats?
 /ba_tracking.js
 /baiduStatistics.js
+/baker?dtstmp=
 /banalytics.js
 /base/es5/bundle.js
 /base/es6/bundle.js
@@ -10504,6 +10505,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||stats.datahjaelp.net^
 ||stats.edicy.com^
 ||stats.esecured.net^
+||stats.ext.v35.us^
 ||stats.externulls.com^
 ||stats.externulls.com^$domain=beeg.com
 ||stats.flixhq.live^
@@ -11133,6 +11135,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||websdk.appsflyer.com^
 ||websdk.appsflyersdk.com^
 ||webservices.websitepros.com^
+||webstats.ghostbuster.ai^
 ||webstats.thaindian.com^
 ||websuccess-data.com/tracker.js
 ||webtrack.chd01.com^
@@ -52898,6 +52901,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||rac.ruutu.fi^
 ||rantapallo.fi/s/redirect/tracking?
 ||stat.mtv3.fi^
+||stats.eprice.fi^
 ||stats.fonecta.fi^
 ||teamtailor.com/pageview
 ||ts.fi/Statistics/Log$image
