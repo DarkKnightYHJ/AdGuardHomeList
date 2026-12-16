@@ -1,8 +1,8 @@
 [Adblock Plus 3.1]
-! Checksum: E5ySoRO7hwLUT0EsHgdcsQ
-! Version: 202612161442
+! Checksum: amGBnl+UPpu7zD2mCAJX4Q
+! Version: 202612162242
 ! Title: ABP filters
-! Last modified: 16 Dec 2026 14:42 UTC
+! Last modified: 16 Dec 2026 22:42 UTC
 ! Expires: 1 hours (update frequency)
 ! Homepage: https://gitlab.com/eyeo/anti-cv/abp-filters-anti-cv
 !
@@ -1057,6 +1057,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||giftedlemon.com^
 ||gladeriver.pro^
 ||gladlythattoady.com^
+||glitterpumps.com^
 ||gloriousacorn.com^
 ||gloriousalder.com^
 ||gloriousberry.info^
@@ -1267,6 +1268,7 @@ marketwatch.com#$#hide-if-contains-visible-text /Advertisement/ 'div[class^="con
 ||mechanicallydrug.com^
 ||mehcleverly.com^
 ||mehpfftjoy.com^
+||mercurymouth.com^
 ||meritvainlydarn.com^
 ||merrilyoval.com^
 ||m.funandnews.de^
@@ -4220,8 +4222,12 @@ winfuture.de#$#hide-if-matches-xpath './/span[.="ANZEIGE"]/ancestor::div[contain
 celleheute.de#$#hide-if-matches-xpath '//*[@data-image-info]/img[contains(@style,"440")]/ancestor::div[@id][@class][1]//parent::div[@data-hook]/parent::div[@id and @class]'; hide-if-matches-xpath './/a[@data-testid]/*[@data-image-info]/img[contains(@style,"300")]/ancestor::a[@target]/parent::div[@id][@class][1]'; hide-if-contains-visible-text /Anzeige/ 'p>span[class][style]';
 freenet.de#$#hide-if-matches-xpath '//div[@class]/img[@referrerpolicy]/ancestor::div[@class][1]'
 xnxx-sexfilme.com#$#hide-if-matches-xpath './/span[contains(text(),"Advertisement")]/parent::div[@class][1]'; hide-if-matches-xpath './/div[contains(@class,"logo")]/ancestor::div[@data-ga_action="join"]/ancestor::aside[@id][1]';
-onvista.de#$#hide-if-contains /^Werbung$/ div.rounded-2xl 'div.rounded-2xl span ^^sh^^ span'; hide-if-contains /^Werbung$/ .ov-carousel__item '.ov-carousel__item span ^^sh^^ span'
+onvista.de#$#hide-if-contains /^Werbung$/ 'div.rounded-2xl > div.rounded-none, div.rounded-2xl' 'div.rounded-2xl span:not(th span) ^^sh^^ span'; hide-if-contains /^Werbung$/ .ov-carousel__item '.ov-carousel__item span ^^sh^^ span'
 onvista.de#$#replace-fetch-response '"scopeCode":"DISPLAY"' '"scopeCode":"X"'
+onvista.de##div:has(> div.rounded-lg.p-3 a[href="/ratgeber/broker-vergleich"])
+onvista.de##section:has(> div.mb-2 div.subline > span.mr-1:first-child:empty)
+onvista.de##table:has(> thead th:nth-last-child(2) > div.text-sm.font-thin > span:first-child:empty) :is(th, td):nth-last-child(2)
+onvista.de#$#hide-if-contains /^W[^a-z]*e[^a-z]*r[^a-z]*b[^a-z]*u[^a-z]*n[^a-z]*g$/ section 'section div.subline'; hide-if-contains '/W[^a-z]*e[^a-z]*r[^a-z]*b[^a-z]*u[^a-z]*n[^a-z]*g von/' '.ov-carousel__inner > div' '.ov-carousel__inner > div div.text-sm'
 ||xnxx-sexfilme.com/*==/^$domain=xnxx-sexfilme.com
 ||xnxx-sexfilme.com/*froload.js?v=2^$domain=xnxx-sexfilme.com
 ||pushpad.xyz^$third-party,domain=xnxx-sexfilme.com

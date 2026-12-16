@@ -1,8 +1,8 @@
 [Adblock Plus 1.1]
-! Checksum: zwUJanCvq/3B9xzbKHUCVQ
-! Version: 202612161442
+! Checksum: 8H72+SklJUqeGIEpOGO4zQ
+! Version: 202612162242
 ! Title: EasyPrivacy
-! Last modified: 16 Dec 2026 14:42 UTC
+! Last modified: 16 Dec 2026 22:42 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://easylist.to/
 ! Licence: https://easylist.to/pages/licence.html
@@ -2249,6 +2249,7 @@
 /shreddit/perfMetrics
 /sig/1?domain=
 /silveregg/js/cookie_lib.js
+/simple.gif?*&hostname=$image
 /simple_reach.js
 /simtracker.min.js
 /site24x7rum-min.js
@@ -8600,7 +8601,6 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
-||cdn.tds.bid/bid.js
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -10171,6 +10171,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||px.marchex.io^
 ||px.mountain.com^
 ||px.owneriq.net^
+||px.tds.bid^
 ||pxchk.net/b/s
 ||pylon.micstatic.com^
 ||qcloud.com/report.go?
@@ -11748,6 +11749,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||xnewsletter.de/count/counter.php?
 ||zs.dhl.de^
 ! Arabic
+||checkout.tabby.ai/dp-event-collector/
 ||shofonline.org/javashofnet/ti.js
 ||stat.kwikmotion.com^
 ||wsimg.com/signals/$script,third-party
@@ -13136,6 +13138,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||beforeitsnews.com/core/ajax/counter/count.php^
 ||behance.net/log
 ||behance.net/v2/logs
+||benzinga.com/www/data_collector
 ||beoecomapim.bang-olufsen.com^
 ||bestpornsites.tv/i/js/extra/metrics.js
 ||bfp.capitalone.com^
@@ -13823,6 +13826,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||hqq.tv/cdn-cgi/trace
 ||html5games.com/event/
 ||htrace.wetvinfo.com^
+||hub2.eldorado.gg^
 ||hubspot.com/api/usage-logging/
 ||huggingface.co/js/script.js
 ||hulkshare.com/ajax/tracker.php
@@ -52494,6 +52498,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||2m.ma/tracking/
 ||khamsat.com/ajax/account_stats?
 ||mosoah.com/analytics.js
+||razi.sa/_app/e/api/s/track
 ||stats.panet.com^
 ||strema.top/ping/?
 ||tags.aljazeera.net^
